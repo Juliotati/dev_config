@@ -1,0 +1,5 @@
+.DS_Store
+.zshrc
+.zsh_history
+.secrets
+.env

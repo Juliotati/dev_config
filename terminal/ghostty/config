@@ -1,0 +1,5 @@
+# cmux / Ghostty background opacity, blur & color
+background = #0b1324
+foreground = #e2e8f0
+background-opacity = 0.82
+background-blur = true
